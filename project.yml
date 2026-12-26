@@ -1,0 +1,19 @@
+name: BusBaiaMare
+targets:
+  BusBaiaMare:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [Sources]
+    scheme: {}
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ro.prototype.busbaiamare
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Bus Baia Mare
+        UILaunchScreen: {}
+        NSLocationWhenInUseUsageDescription: Pour afficher votre position et calculer les trajets à pied.
